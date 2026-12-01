@@ -1,4 +1,4 @@
-[![Rafael Oliveira Molina, Backend Engineer in Brazil. Three merged pull requests across Google and Cloudflare.](https://raw.githubusercontent.com/rafamolina1/rafamolina1/main/assets/upstream-profile.svg)](#open-source-contributions)
+[![Rafael Oliveira Molina, Backend Engineer in Brazil. Open source contributions to Google, Cloudflare and the U.S. Federal Government.](https://raw.githubusercontent.com/rafamolina1/rafamolina1/main/assets/upstream-profile.svg?v=gov)](#open-source-contributions)
 
 # Rafael Oliveira Molina
 
