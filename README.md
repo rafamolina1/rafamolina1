@@ -1,14 +1,15 @@
-[![Rafael Oliveira Molina, Backend Engineer in Brazil. Open source contributions to Google, Cloudflare and the U.S. Federal Government.](https://raw.githubusercontent.com/rafamolina1/rafamolina1/main/assets/profile-google-cloudflare-us-government.svg)](#open-source-contributions)
+[![Rafael Oliveira Molina, Backend Engineer in Brazil. Open source contributions to Google, Cloudflare, the U.S. Federal Government and the Brazilian Federal Government.](https://raw.githubusercontent.com/rafamolina1/rafamolina1/main/assets/profile-google-cloudflare-us-brazil.svg)](#open-source-contributions)
 
 # Rafael Oliveira Molina
 
-I’m a backend engineer from Brazil with five years of experience building APIs and distributed systems for logistics and SaaS. At Zinger Transportation, I tripled load processing throughput from **20 to 60 loads per second**. In open source, I work on Linux compatibility in **Google’s gVisor**, API documentation in **Cloudflare’s Chanfana**, and accessibility and spam protection for **Data.gov**, a U.S. federal government system.
+I’m a backend engineer from Brazil with five years of experience building APIs and distributed systems for logistics and SaaS. At Zinger Transportation, I tripled load processing throughput from **20 to 60 loads per second**. In open source, I work on Linux compatibility in **Google’s gVisor**, API documentation in **Cloudflare’s Chanfana**, and accessibility and spam protection for **Data.gov**, a U.S. federal government system. I also contribute to **Ro-dou**, a Brazilian federal government system, restoring email table rendering while preserving HTML sanitization.
 
 [Portfolio](https://rafamolinadev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rafaelmolinadev/) · [Email](mailto:rafaeloliveiramolina@gmail.com) · [Merged pull requests](https://github.com/search?q=author%3Arafamolina1+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
 
 ## Open source contributions
 
 <div align="left">
+  <a href="https://github.com/gestaogovbr/Ro-dou/pull/388"><img src="https://img.shields.io/badge/Brazilian_Federal_Government-1_merged_PR-009B3A?style=for-the-badge" alt="Brazilian Federal Government: 1 merged pull request" /></a>
   <a href="https://github.com/gvisor/gvisor/pull/17107"><img src="https://img.shields.io/badge/Google-1_merged_PR-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google: 1 merged pull request" /></a>
   <a href="https://github.com/cloudflare/chanfana/pulls?q=is%3Apr+is%3Amerged+author%3Arafamolina1"><img src="https://img.shields.io/badge/Cloudflare-2_merged_PRs-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare: 2 merged pull requests" /></a>
   <a href="https://github.com/GSA/datagov-catalog/pulls?q=is%3Apr+author%3Arafamolina1"><img src="https://img.shields.io/badge/U.S._Federal_Government-2_merged_PRs-005EA2?style=for-the-badge" alt="U.S. Federal Government · Data.gov · 2 merged pull requests" /></a>
@@ -19,6 +20,7 @@ I’m a backend engineer from Brazil with five years of experience building APIs
 
 | Project | Pull request | Contribution |
 | --- | --- | --- |
+| **Brazilian Federal Government · Ro-dou** | [#388](https://github.com/gestaogovbr/Ro-dou/pull/388) · Merged | Fixed an HTML sanitizer regression to preserve email tables, captions and merged cells while retaining unsafe-content restrictions. Validated with 474 tests and local delivery across all four content modes. |
 | **U.S. Federal Government · Data.gov** | [#523](https://github.com/GSA/datagov-catalog/pull/523) · Merged | Strengthened contact form honeypots with shared Jinja markup, accessible field concealment and blocked-submission logging without submitted content. Validated with 429 unit tests and 21 browser tests across Chromium, Firefox and WebKit. |
 | **U.S. Federal Government · Data.gov** | [#521](https://github.com/GSA/datagov-catalog/pull/521) · Merged | Restored accessible colors for file format badges on Data.gov. Added 20 browser test cases covering contrast, keyboard focus and other regressions across the 13-color palette. |
 | **Google · gVisor** | [#17107](https://github.com/gvisor/gvisor/pull/17107) | Fixed access control for `/proc/[pid]/fdinfo` in Go by enforcing ptrace read permission. Added regression tests in C++. |
