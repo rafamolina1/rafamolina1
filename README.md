@@ -1,4 +1,4 @@
-[![Rafael Oliveira Molina, Backend Engineer in Brazil. Open source contributions to Google, Cloudflare, the U.S. Federal Government and the Brazilian Federal Government.](https://raw.githubusercontent.com/rafamolina1/rafamolina1/main/assets/profile-google-cloudflare-us-brazil.svg)](#open-source-contributions)
+[![Rafael Oliveira Molina, Backend Engineer in Brazil. Open source contributions to Google, Cloudflare, the U.S. Federal Government and the Brazilian Federal Government.](https://raw.githubusercontent.com/rafamolina1/rafamolina1/main/assets/profile-government-banner-v2.svg)](#open-source-contributions)
 
 # Rafael Oliveira Molina
 
