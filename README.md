@@ -2,7 +2,7 @@
 
 # Rafael Oliveira Molina
 
-I’m a backend engineer from Brazil with five years of experience building APIs and distributed systems for logistics and SaaS. At Zinger Transportation, I tripled load processing throughput from **20 to 60 loads per second**. In open source, I work on Linux compatibility in **Google’s gVisor**, API documentation in **Cloudflare’s Chanfana**, and accessibility and spam protection for **Data.gov**, a U.S. federal government system. I also contribute to **Ro-dou**, a Brazilian federal government system, restoring email table rendering while preserving HTML sanitization.
+I’m a backend engineer from Brazil with five years of experience building APIs and distributed systems for logistics and SaaS. At Zinger Transportation, I tripled load processing throughput from **20 to 60 loads per minute**. In open source, I work on Linux compatibility in **Google’s gVisor**, API documentation in **Cloudflare’s Chanfana**, and accessibility and spam protection for **Data.gov**, a U.S. federal government system. I also contribute to **Ro-dou**, a Brazilian federal government system, restoring email table rendering while preserving HTML sanitization.
 
 [Portfolio](https://rafamolinadev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rafaelmolinadev/) · [Email](mailto:rafaeloliveiramolina@gmail.com) · [Merged pull requests](https://github.com/search?q=author%3Arafamolina1+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
 
